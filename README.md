@@ -5,6 +5,8 @@
   </a>
 </p>
 
+🌋 **My work, my projects and how to reach me: [joffreyberrier.dev](https://joffreyberrier.dev)**
+
 🇫🇷 I'm Joffrey, a French self-taught developer and tech enthusiast.
 I have been working in IT for 10+ years. I'm currently **Head of Engineering** at [**HeyPongo**](https://heypongo.com) and **CTO** at [**ArtxFood**](https://www.artxfood.fr). Previously, I spent nearly 5 years at [**Le Collectionist**](https://www.lecollectionist.com/en), first as Lead Front-End Developer then as Head of Engineering, where I built and led a 30+ person global tech team.
 
@@ -19,10 +21,3 @@ I love <img height="15px" alt="vuejs" src="./vuejs.png"> <img height="15px" alt=
 I'm also the creator of **[Paperoad](https://www.paperoad.com/en)**, where I turn travel adventures into custom-printed posters and maps, and **[Feedbug](https://feedbug.app)**, an AI-powered tool that turns raw user feedback into clear, actionable insights. Not open source, but cool projects too! 👊
 
 In case you're interested, I also write articles on **[Medium](https://medium.com/@joffrey.berrier)**.
-
-<a href="https://github.com/joffreyBerrier">
-  <img align="center" src="https://github-readme-stats.vercel.app/api?username=joffreyBerrier&count_private=true" /> 
-</a>
-<a href="https://github.com/joffreyBerrier">
-  <img align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=joffreyBerrier" />
-</a>
